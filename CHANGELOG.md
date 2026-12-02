@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [2.6.0] - 2026-12-02
+
+### Changed
+- `synapse-sdk` 핀 `2026.2.46` → `2026.2.48` (SYN-8336). 플러그인 코드 변경은 없다.
+  - SDK 2026.2.48(SYN-8336): 한 회차에 내용이 같은 파일이 둘 있으면 하나만 올리고 나머지는 건너뜀으로 보고한다(`LOCAL_DUPLICATES_SKIPPED`, `data_files` metric 의 `skipped`). backend 가 이 회차에서 앞서 만든 유닛에 합친 입력은 유닛 생성이 아니라 합쳐짐으로 센다(결과 `merged_data_units`, `data_units` metric 의 `merged`, 로그 `DATA_UNIT_MERGED`). 중복 판정은 primary 파일의 checksum 만 본다.
+  - 사이 버전 2026.2.47(SYN-8315)은 스마트툴 배포 중 표지이고, 업로드 경로 변경은 없다.
+
 ## [2.5.8] - 2026-12-02
 
 ### Changed
