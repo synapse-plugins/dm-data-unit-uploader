@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [2.5.7] - 2026-12-02
+
+### Changed
+- `synapse-sdk` 의존성 `2026.2.24` → `2026.2.44`. 플러그인 코드 변경은 없습니다.
+  - SDK 2026.2.44(SYN-8286): 업로드 content guard 가 `.xml` 의 `<object>` 를 스크립트 삽입으로 보지 않아 Pascal VOC 정답 XML 이 올라간다. 종전에는 박스가 있는 XML 이 `UNSAFE_FILE_CONTENT`(embedded_frame)로 제외됐다(staging 컬렉션 618, 121개 중 81개). XML 의 `iframe`·`embed`·`script` 는 계속 막는다.
+  - 사이 버전(2026.2.25~2026.2.43)은 학습·Serve·to_task·export·`plugin check` 변경이고, 업로드 경로 변경은 없다.
+
 ## [2.5.6] - 2026-11-24
 
 ### Changed
