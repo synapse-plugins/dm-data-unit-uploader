@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [2.5.8] - 2026-12-02
+
+### Changed
+- `synapse-sdk` 의존성 `2026.2.44` → `2026.2.46`. 플러그인 코드 변경은 없습니다.
+  - SDK 2026.2.46(SYN-8331): 영상 VFR 검사가 ffprobe 5 이상에서도 동작한다. 종전에는 ffprobe 5 이상 환경에서 모든 영상이 `FILE_CORRUPTED`(Video analysis failed)로 기록되고 VFR 영상을 잡지 못했다. staging 워커(ffprobe 4.4.2)의 판정은 같다.
+  - 사이 버전 2026.2.45(SYN-8327)는 스마트툴 배포 거부 오류 표지이고, 업로드 경로 변경은 없다.
+
 ## [2.5.7] - 2026-12-02
 
 ### Changed
